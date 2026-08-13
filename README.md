@@ -1,7 +1,9 @@
+
+
 LED Matrix Flappy Bird homage
 ===================
 
-An interesting excercise in Arduino game programming using one button and an 8x8 LED matrix.
+An interesting exercise in Arduino game programming using one button and an 8x8 LED matrix.
 
 To run this project you need the following:
 
